@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nabiha Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #0f172a;
+  color: white;
+}
+
+/* Navbar */
+nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 50px;
+  background: rgba(0,0,0,0.3);
+  position: sticky;
+  top: 0;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 15px;
+}
+
+/* Hero */
+.hero {
+  text-align: center;
+  padding: 100px 20px;
+}
+
+.hero h1 {
+  font-size: 40px;
+}
+
+.hero span {
+  color: #38bdf8;
+}
+
+.btn {
+  background: #38bdf8;
+  padding: 10px 20px;
+  border-radius: 20px;
+  display: inline-block;
+  margin-top: 20px;
+  color: black;
+  text-decoration: none;
+}
+
+/* Sections */
+section {
+  padding: 60px 20px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+/* Cards */
+.card {
+  background: #1e293b;
+  padding: 20px;
+  margin: 20px 0;
+  border-radius: 15px;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 0 20px #38bdf8;
+}
+
+/* Skills */
+.skills span {
+  background: #38bdf8;
+  color: black;
+  padding: 8px 12px;
+  margin: 5px;
+  display: inline-block;
+  border-radius: 10px;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #020617;
+}
+
+/* Responsive */
+@media(max-width:600px) {
+  .hero h1 {
+    font-size: 28px;
+  }
+}
+</style>
+
+</head>
+
+<body>
+
+<!-- Navbar -->
+<nav>
+  <h2>Nabiha</h2>
+  <div>
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<!-- Hero -->
+<div class="hero">
+  <h1>Hi, I'm <span>Nabiha Sulthana</span></h1>
+  <p>AI & ML Student | Future AI Developer</p>
+  <a href="#projects" class="btn">View Projects</a>
+</div>
+
+<!-- About -->
+<section id="about">
+  <h2>About Me</h2>
+  <div class="card">
+    <p>
+      Motivated B.Tech student specializing in Artificial Intelligence and Machine Learning. 
+      Passionate about building real-world AI applications and solving problems using technology.
+    </p>
+  </div>
+
+  <h2>Skills</h2>
+  <div class="card skills">
+    <span>Python</span>
+    <span>C</span>
+    <span>HTML</span>
+    <span>CSS</span>
+    <span>GitHub</span>
+    <span>VS Code</span>
+  </div>
+</section>
+
+<!-- Projects -->
+<section id="projects">
+  <h2>Projects</h2>
+
+  <div class="card">
+    <h3>AI Disease Prediction System</h3>
+    <p>ML-based web app using Flask & Scikit-learn to predict diseases from symptoms.</p>
+    <a href="https://model-asset-manager--nabihasulthana.replit.app" target="_blank" class="btn">Live Demo</a>
+  </div>
+
+  <div class="card">
+    <h3>Portfolio Website</h3>
+    <p>Responsive website to showcase skills and projects using HTML & CSS.</p>
+  </div>
+
+  <div class="card">
+    <h3>To-Do List Application</h3>
+    <p>Python-based task manager with CRUD operations.</p>
+  </div>
+
+</section>
+
+<!-- Education -->
+<section>
+  <h2>Education</h2>
+  <div class="card">
+    <p>B.Tech (AI & ML) – MITS (2024–2028) | CGPA: 7.7</p>
+    <p>Intermediate – 97.2%</p>
+    <p>SSC – 89%</p>
+  </div>
+</section>
+
+<!-- Contact -->
+<section id="contact">
+  <h2>Contact</h2>
+  <div class="card">
+    <p>Email: shaiknabihasulthana@gmail.com</p>
+    <p>Phone: 6262262214</p>
+    <p><a href="https://github.com/Nabihasulthana-09">GitHub</a></p>
+    <p><a href="https://linkedin.com/in/nabiha-sulthana-shaik-01607132b">LinkedIn</a></p>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Nabiha Sulthana</p>
+</footer>
+
+</body>
+</html>
